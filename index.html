@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Evaluate API launch quality across design, resilience, and support readiness." />
+  <title>API Launch Readiness Scorecard</title>
+  <link rel="stylesheet" href="./assets/tool.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="./">&larr; Back to Local Tools</a>
+      <span class="badge">Delivery</span>
+    </div>
+
+    <div class="card">
+      <h1 id="tool-title"></h1>
+      <p class="subtitle" id="tool-description"></p>
+      <div id="app"></div>
+    </div>
+
+    <div class="footer-note">Static browser utility for VPN-restricted environments (no installation required).</div>
+  </div>
+
+  <script>
+    window.TOOL_CONFIG = {"title": "API Launch Readiness Scorecard", "description": "Evaluate API launch quality across design, resilience, and support readiness.", "category": "Delivery", "type": "scorecard", "criteria": [{"name": "API Launch Readiness impact fit", "weight": 5}, {"name": "Scope and acceptance clarity", "weight": 4}, {"name": "Test and validation coverage", "weight": 4}, {"name": "Deployment safety controls", "weight": 3}, {"name": "Operational ownership and support", "weight": 3}, {"name": "Cross-team communication readiness", "weight": 4}]};
+  </script>
+  <script src="./assets/tool-core.js"></script>
+</body>
+</html>
